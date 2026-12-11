@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Əks mühəndislik: x86-64 və ARM arxitekturalarında binar analiz və zərərli proqramların tədqiqi. Source code and laboratory files"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Qanbayev"
+    given-names: "Asif"
+    affiliation: "Academy of the State Customs Committee of the Republic of Azerbaijan"
+    orcid: "https://orcid.org/0009-0007-5029-5280"
+repository-code: "https://github.com/aganbayev/Eks-muhendislik-x86-64-ve-ARM-arxitekturalarinda-binar-analiz-ve-zererli-proqramlarin-tedqiqi"
+keywords:
+  - reverse engineering
+  - binary analysis
+  - malware analysis
+  - IoT malware
+license: MIT

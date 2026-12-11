@@ -49,3 +49,13 @@ book's listings, and `results_book/` (or `out_book/`) holds the outputs quoted i
 Ubuntu 24.04, GCC 13.3, Clang/LLD 18, NASM, QEMU user-mode, GDB, Ghidra 12.x with JDK 25,
 YARA 4.5, Python 3 (pefile, pyelftools, capstone, yara-python, z3). Windows labs: FLARE VM
 (x64dbg, Procmon, PE-bear, Ghidra).
+
+## License
+
+The source code and lab files in this repository are released under the MIT License
+(see `LICENSE`). The text of the book itself is not covered by this license.
+
+## Citation
+
+Citation metadata is in `CITATION.cff` (GitHub shows it as "Cite this repository").
+Each GitHub release is archived on Zenodo with a DOI.

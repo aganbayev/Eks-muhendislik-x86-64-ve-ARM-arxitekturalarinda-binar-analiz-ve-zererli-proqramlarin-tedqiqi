@@ -1,0 +1,30 @@
+{
+  "title": "Əks mühəndislik: x86-64 və ARM arxitekturalarında binar analiz və zərərli proqramların tədqiqi. Source code and laboratory files",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Source code, scripts and laboratory files accompanying the Azerbaijani textbook <i>Əks mühəndislik: x86-64 və ARM arxitekturalarında binar analiz və zərərli proqramların tədqiqi</i> (Reverse Engineering: Binary Analysis and Malware Research on x86-64 and ARM Architectures) by Asif Qanbayev, Baku, 2027.</p><p>The repository contains one archive per chapter (22 chapters and Appendix A) and the Windows laboratory archives. Topics: C-to-machine-code compilation, ELF and PE formats, x86-64, ARM and MIPS assembly, static and dynamic analysis, emulation (QEMU, Unicorn, Qiling), obfuscation and anti-analysis, IoT malware analysis (Mirai, Gafgyt, Tsunami), YARA, crackme and CTF tasks. No live malware is included.</p>",
+  "creators": [
+    {
+      "name": "Qanbayev, Asif",
+      "affiliation": "Academy of the State Customs Committee of the Republic of Azerbaijan",
+      "orcid": "0009-0007-5029-5280"
+    }
+  ],
+  "keywords": [
+    "reverse engineering",
+    "binary analysis",
+    "malware analysis",
+    "x86-64",
+    "ARM",
+    "MIPS",
+    "ELF",
+    "PE",
+    "IoT malware",
+    "Ghidra",
+    "YARA",
+    "textbook"
+  ],
+  "language": "aze",
+  "access_right": "open",
+  "license": "MIT"
+}
